@@ -1,58 +1,56 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Agus
+    name: Hendra
     message: >-
-      Saya menyewa scaffolding dari scaffolding.bangunan.co untuk proyek
-      bangunan rumah. Prosesnya tanpa hambatan, tepat waktu, dan kualitas
-      scaffolding luar biasa.
+      Scaffolding dari scaffolding.bangunan.co sangat membantu untuk proyek
+      saya. Pengiriman tepat waktu, dan kualitasnya kokoh.
     response: >-
       Kami sangat menghargai ulasan Anda. Terima kasih telah mempercayakan
       proyek Anda kepada kami!
     rating: 4
   - avatar: /images/admin/avatar2.png
-    name: Sari
+    name: Nina
     message: >-
       scaffolding.bangunan.co sangat bermanfaat dalam pembangunan ruko saya.
-      Layanan mereka ramah, dan scaffolding yang disediakan sesuai dengan
+      Layanan mereka profesional, dan scaffolding yang disediakan sesuai dengan
       kebutuhan proyek.
     response: >-
       Terima kasih, atas kepercayaannya. Kami akan terus memberikan pelayanan
       terbaik!
     rating: 5
   - avatar: /images/admin/avatar3.png
-    name: Dedi
+    name: Andi
     message: >-
-      Layanan scaffolding dari scaffolding.bangunan.co sangat terpercaya untuk
-      proyek gedung saya. Timnya cepat tanggap dan pemasangannya tepat.
+      Saya menyewa scaffolding untuk proyek kantor saya, dan layanannya sangat
+      baik. Pemasangannya cepat.
     response: >-
       Terima kasih! Kami berkomitmen untuk memberikan layanan terbaik bagi
       setiap proyek, termasuk kantor Anda.
     rating: 4
   - avatar: /images/admin/avatar4.png
-    name: Budi
+    name: Agus
     message: >-
-      Saya sangat puas dengan layanan sewa scaffolding dari
-      scaffolding.bangunan.co. Prosesnya mudah dan mempercepat dalam pengerjaan
-      proyek saya.
+      Scaffolding dari scaffolding.bangunan.co luar biasa, dan layanannya cepat.
+      Sangat mendukung proyek saya.
     response: >-
       Senang mendengar Anda puas dengan hasilnya. Terima kasih atas
       kepercayaannya dalam menggunakan layanan kami.
     rating: 4
   - avatar: /images/admin/avatar5.png
-    name: Nina
+    name: Siti
     message: >-
-      Scaffolding.bangunan.co memberikan solusi tepat untuk proyek saya.
-      Scaffolding yang saya sewa kokoh, dan layanannya profesional.
+      Pelayanan scaffolding.bangunan.co sangat memudahkan untuk proyek bangunan
+      saya. Solusi yang diberikan memuaskan dan scaffolding-nya terbaik.
     response: >-
       Terima kasih! Kami senang dapat membantu mewujudkan proyek Anda dengan
       solusi scaffolding terbaik.
     rating: 5
   - avatar: /images/admin/avatar6.png
-    name: Budi
+    name: Eko
     message: >-
       Scaffolding.bangunan.co memberikan layanan profesional untuk proyek saya.
-      Scaffolding yang disediakan berkualitas, dan layanannya terpercaya.
+      Scaffolding yang disediakan kokoh, dan layanannya profesional.
     response: >-
-      Kami senang mendengar bahwa Anda puas dengan layanan kami. Terima kasih
-      atas ulasannya!
+      Terima kasih, atas ulasan positifnya. Kami akan terus memberikan layanan
+      terbaik untuk setiap proyek Anda.
     rating: 5
